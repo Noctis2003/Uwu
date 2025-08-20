@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Certificate - Manjot Singh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Merriweather', serif;
+            background: #f8fafc;
+        }
+        .certificate-title {
+            font-family: 'Playfair Display', serif;
+        }
+        .signature-font {
+            font-family: 'Dancing Script', cursive;
+        }
+        .realistic-signature {
+            font-family: 'Dancing Script', cursive;
+            font-weight: 700;
+            transform: rotate(-3deg) skew(-5deg);
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            filter: opacity(0.9);
+        }
+        .certificate-container {
+            background: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 8px solid #1e40af;
+            border-image: linear-gradient(45deg, #1e40af, #3b82f6, #1e40af) 1;
+        }
+        .decorative-line {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #1e40af, transparent);
+        }
+        .corner-decoration {
+            width: 60px;
+            height: 60px;
+            border: 4px solid #1e40af;
+            position: absolute;
+        }
+        .corner-top-left {
+            top: 20px;
+            left: 20px;
+            border-right: none;
+            border-bottom: none;
+        }
+        .corner-top-right {
+            top: 20px;
+            right: 20px;
+            border-left: none;
+            border-bottom: none;
+        }
+        .corner-bottom-left {
+            bottom: 20px;
+            left: 20px;
+            border-right: none;
+            border-top: none;
+        }
+        .corner-bottom-right {
+            bottom: 20px;
+            right: 20px;
+            border-left: none;
+            border-top: none;
+        }
+        
+        /* Print styles */
+        @media print {
+            @page {
+                size: A4 landscape;
+                margin: 0.3in;
+            }
+            body {
+                background: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .certificate-container {
+                box-shadow: none !important;
+                border: 6px solid #1e40af !important;
+                height: 100vh !important;
+                max-height: none !important;
+            }
+            .certificate-content {
+                height: calc(100vh - 1in) !important;
+                display: flex !important;
+                flex-direction: column !important;
+                justify-content: space-between !important;
+            }
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+    <div class="w-full max-w-5xl certificate-container relative rounded-lg overflow-hidden">
+        <!-- Corner Decorations -->
+        <div class="corner-decoration corner-top-left"></div>
+        <div class="corner-decoration corner-top-right"></div>
+        <div class="corner-decoration corner-bottom-left"></div>
+        <div class="corner-decoration corner-bottom-right"></div>
+        
+        <!-- Certificate Content -->
+        <div class="p-6 md:p-8 text-center relative z-10 certificate-content">
+            <!-- Logo -->
+            <div class="mb-4">
+                <img src="triberary.png" alt="Triberary Logo" class="w-20 h-20 mx-auto object-cover rounded-full border-4 border-blue-200 shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/80x80/1e40af/ffffff?text=LOGO';">
+            </div>
+            
+            <!-- Top Decorative Line -->
+            <div class="decorative-line mb-4"></div>
+            
+            <!-- Certificate Title -->
+            <h1 class="certificate-title text-3xl md:text-4xl font-bold text-blue-900 mb-2 tracking-wide">
+                CERTIFICATE
+            </h1>
+            <h2 class="certificate-title text-xl md:text-2xl font-semibold text-blue-800 mb-4">
+                OF INTERNSHIP
+            </h2>
+            
+            <!-- Decorative Line -->
+            <div class="decorative-line mb-4"></div>
+            
+            <!-- Presentation Text -->
+            <p class="text-base text-gray-700 mb-3">
+                This is to certify that
+            </p>
+            
+            <!-- Intern Name -->
+            <h3 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3 certificate-title">
+                Manjot Singh
+            </h3>
+            
+            <!-- Underline for name -->
+            <div class="w-64 h-1 bg-blue-900 mx-auto mb-4"></div>
+            
+            <!-- Main Certificate Text -->
+            <div class="max-w-3xl mx-auto mb-4">
+                <p class="text-sm md:text-base text-gray-700 leading-relaxed">
+                    has successfully completed the internship program at <strong class="text-blue-900">Noctisgroup.</strong>, 
+                    a leading American technology company, from <strong>June 1st, 2025</strong> to <strong>July 20th, 2025</strong>. 
+                    During this period, the intern has demonstrated exceptional skills, dedication, and professionalism in their assigned 
+                    responsibilities and has made valuable contributions to our organization.
+                </p>
+            </div>
+            
+            <!-- Decorative Line -->
+            <div class="decorative-line mb-12"></div>
+            
+            <!-- Signature and Date Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-2xl mx-auto">
+                <!-- Signature -->
+                <div class="text-center">
+                    <div class="w-48 h-16 mx-auto mb-2 border-b-2 border-gray-400 flex items-end justify-center relative">
+                        <span class="realistic-signature text-2xl text-blue-800 pb-2">Sarah M. Johnson</span>
+                    </div>
+                    <p class="text-sm text-gray-600 font-semibold">Authorized Signature</p>
+                    <p class="text-sm text-gray-600">Human Resources Director</p>
+                </div>
+                
+                <!-- Date -->
+                <div class="text-center">
+                    <div class="w-48 h-16 mx-auto mb-2 border-b-2 border-gray-400 flex items-end justify-center">
+                        <span class="text-lg text-blue-900 pb-2 font-semibold">August 20th, 2025</span>
+                    </div>
+                    <p class="text-sm text-gray-600 font-semibold">Date of Issue</p>
+                    <p class="text-xs text-gray-500">United States of America</p>
+                </div>
+            </div>
+            
+            <!-- Company Seal/Logo Space -->
+            <div class="mt-12">
+                <div class="w-24 h-24 mx-auto border-4 border-blue-900 rounded-full flex items-center justify-center bg-blue-50 relative shadow-lg">
+                    <div class="text-center">
+                        <div class="text-blue-900 font-bold text-xs leading-none">NOCTIS</div>
+                        <div class="text-blue-900 font-bold text-xs leading-none">GROUP</div>
+                        <div class="w-8 h-0.5 bg-blue-900 mx-auto my-1"></div>
+                        <div class="text-blue-900 text-xs leading-none">2025</div>
+                    </div>
+                    <!-- Seal decorative elements -->
+                    <div class="absolute inset-2 border border-blue-300 rounded-full opacity-50"></div>
+                    <div class="absolute top-1 left-1/2 transform -translate-x-1/2 w-1 h-1 bg-blue-900 rounded-full"></div>
+                    <div class="absolute bottom-1 left-1/2 transform -translate-x-1/2 w-1 h-1 bg-blue-900 rounded-full"></div>
+                    <div class="absolute left-1 top-1/2 transform -translate-y-1/2 w-1 h-1 bg-blue-900 rounded-full"></div>
+                    <div class="absolute right-1 top-1/2 transform -translate-y-1/2 w-1 h-1 bg-blue-900 rounded-full"></div>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">Official Company Seal</p>
+            </div>
+            
+            <!-- Bottom Decorative Line -->
+            <div class="decorative-line mt-8"></div>
+        </div>
+    </div>
+</body>
+</html>
+
